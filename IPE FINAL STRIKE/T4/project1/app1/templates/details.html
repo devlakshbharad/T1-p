@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for i in student %}
+    <p> {{i.C_name}}</p>
+
+    <br>
+    <p>{{i.C_code}}</p>
+    <br>
+    <p>{{i.Desc}}</p><br>
+    <p>{{i.Inst}}</p>
+    <p>{{i.duration}}</p>
+    <p>{{i.Credits}}</p>
+
+    {% endfor %}
+    
+</body>
+</html>

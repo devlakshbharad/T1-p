@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+
+    <form method="get">
+        <input type="text" name="q1" placeholder="search here">
+        <button type="submit">Search</button>
+    </form>
+    
+    <table border="2px">
+       
+        <tr>
+            <th>
+                Course_name
+        </th>
+        <th>
+            Course_code
+        </th>
+        <th>
+            description
+        </th>
+        <th>
+            Instruction
+        </th>
+        <th>
+            duration
+        </th>
+        <th>
+            Credits
+        </th>
+        <th>
+            action
+        </th>
+        {% for i in student %}
+        <tr>
+            <td>
+            {{i.C_name}}
+</td>
+
+        
+           <td>
+            {{i.C_code}}
+
+
+        </td>
+           <td>
+            {{i.Desc}}
+
+
+        </td>
+           <td>
+            {{i.Inst}}
+
+
+        </td>
+           <td>
+            {{i.duration}}
+
+
+        </td>
+           <td>
+            {{i.Credits}}
+
+
+        </td>
+           <td>
+            <a href="{% url 'details' i.pk %}">View</a>
+            <a href="{% url 'update' i.pk %}">Update</a>
+            <a href="{% url 'delete' i.pk %}">Delete</a>
+
+
+        </td>
+
+
+    </tr>
+    {% endfor %}
+
+    </table>
+
+    <!-- {% else %}
+    <a href="{% url 'login' %}"> Login first</a>
+    {% endif %} -->
+    
+</body>
+</html>
